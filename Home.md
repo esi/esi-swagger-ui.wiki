@@ -1,6 +1,6 @@
 # What is ESI Swagger UI?
 
-This is the v3 (by swagger-ui standards) home of the ESI web UI. This repo exists to allow third party contributions to the UI that powers https://esi.tech.ccp.is/ui/
+This is the v3 (by swagger-ui standards) home of the ESI web UI. This repo exists to allow third party contributions to the UI that powers https://esi.evetech.net/ui
 
 
 # How do I run this?
